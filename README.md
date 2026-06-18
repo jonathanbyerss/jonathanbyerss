@@ -4,10 +4,9 @@
 
 __zai !!__
 
+                     jonathan byers yume ! mirrorsharing
 
-ㅤㅤㅤㅤㅤ16 ' ᝰ.ᐟ
-
-ㅤㅤㅤㅤㅤ  ㅤㅤㅤㅤㅤshe/her . .
+ㅤㅤㅤㅤㅤ  ㅤㅤㅤㅤㅤshe/her . 
 
 ㅤㅤㅤㅤㅤㅤㅤ' just know , even in your darkest of times , if you fail to find the light , 
 
